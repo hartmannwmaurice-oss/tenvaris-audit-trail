@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-08",
-  "timestamp": "2026-12-08T19:01:58.733249Z",
+  "date": "2026-12-09",
+  "timestamp": "2026-12-09T19:01:55.115828Z",
   "system": "TENVARIS INQDATA Engine v1.0.0",
   "signal": {
-    "FDRI": 0.5981,
-    "F_t": 0.5696,
+    "FDRI": 0.5946,
+    "F_t": 0.5663,
     "regime": "Crash Setup",
     "signal": "ACT",
-    "A_t": 1.9838,
+    "A_t": 1.9545,
     "collar": "elevated",
-    "calc_hash": "df557f666464",
-    "L_t": 0.4155,
-    "V_t": 0.5692,
-    "C_t": 0.6573,
+    "calc_hash": "be0d537ac392",
+    "L_t": 0.4341,
+    "V_t": 0.571,
+    "C_t": 0.6417,
     "Q_t": 0.3423,
-    "LCRI_t": 0.7483,
+    "LCRI_t": 0.7329,
     "p_stable": 0.0,
     "p_stress": 0.9
   },
   "trade_recommendation": {
     "core_action": "MINIMAL LONG + SHORT OVERLAY",
-    "core_instrument": "SPY @ ~$723.52 + SH ETF",
+    "core_instrument": "SPY @ ~$723.29 + SH ETF",
     "hedge_type": "PURE LONG VOLATILITY + SHORT",
     "put_instrument": "SPY Put Spread $651/$579",
     "put_strike_pct": -10.0,
@@ -29,20 +29,20 @@
     "payoff_up": 0.2,
     "payoff_down": 26.0,
     "max_loss": 3.2,
-    "rec_hash": "799f0091b990"
+    "rec_hash": "e1eb8d623027"
   },
   "derivatives": {
-    "vix_spot": 21.809999465942383,
-    "vix_3m": 22.920000076293945,
-    "skew": 146.92999267578125,
-    "vvix": 101.91000366210938,
-    "term_structure": "CONTANGO",
+    "vix_spot": 21.450000762939453,
+    "vix_3m": 22.450000762939453,
+    "skew": 145.27000427246094,
+    "vvix": 102.22000122070312,
+    "term_structure": "FLAT",
     "stress_level": "HIGH",
-    "aggregate_score": 0.58
+    "aggregate_score": 0.685
   },
   "audit": {
     "immutable": true,
-    "chain_hash": "df557f666464",
+    "chain_hash": "be0d537ac392",
     "note": "Signal generated before market open. Cannot be retroactively modified."
   }
 }
