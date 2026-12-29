@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-29",
+  "timestamp": "2026-12-29T19:01:49.642674Z",
+  "system": "TENVARIS INQDATA Engine v1.0.0",
+  "signal": {
+    "FDRI": 0.4227,
+    "F_t": 0.4026,
+    "regime": "Systemic",
+    "signal": "ACT",
+    "A_t": 1.5134,
+    "collar": "moderate",
+    "calc_hash": "cda7ea586531",
+    "L_t": 0.3958,
+    "V_t": 0.3619,
+    "C_t": 0.5257,
+    "Q_t": 0.3568,
+    "LCRI_t": 0.3805,
+    "p_stable": 0.0,
+    "p_stress": 0.7608
+  },
+  "trade_recommendation": {
+    "core_action": "LONG SPY \u2014 REDUCED 50%",
+    "core_instrument": "SPY @ ~$735.25",
+    "hedge_type": "LONG STRADDLE + ELEVATED VOL",
+    "put_instrument": "SPY Put $684",
+    "put_strike_pct": -7.0,
+    "put_expiry": "2027-02-19",
+    "call_instrument": "SPY ATM Call $735",
+    "payoff_up": 4.5,
+    "payoff_down": 4.5,
+    "max_loss": 1.8,
+    "rec_hash": "47579d889c2b"
+  },
+  "derivatives": {
+    "vix_spot": 16.040000915527344,
+    "vix_3m": 18.700000762939453,
+    "skew": 153.72999572753906,
+    "vvix": 81.55000305175781,
+    "term_structure": "CONTANGO",
+    "stress_level": "ELEVATED",
+    "aggregate_score": 0.405
+  },
+  "audit": {
+    "immutable": true,
+    "chain_hash": "cda7ea586531",
+    "note": "Signal generated before market open. Cannot be retroactively modified."
+  }
+}
