@@ -1,48 +1,48 @@
 {
-  "date": "2026-12-30",
-  "timestamp": "2026-12-30T19:01:42.781316Z",
+  "date": "2026-12-31",
+  "timestamp": "2026-12-31T19:01:54.798098Z",
   "system": "TENVARIS INQDATA Engine v1.0.0",
   "signal": {
-    "FDRI": 0.4195,
-    "F_t": 0.3995,
+    "FDRI": 0.4478,
+    "F_t": 0.4264,
     "regime": "Systemic",
     "signal": "ACT",
-    "A_t": 1.4965,
+    "A_t": 1.5829,
     "collar": "moderate",
-    "calc_hash": "c2af310e31bc",
-    "L_t": 0.3788,
-    "V_t": 0.3645,
-    "C_t": 0.516,
+    "calc_hash": "3023be0c1e2a",
+    "L_t": 0.3717,
+    "V_t": 0.3975,
+    "C_t": 0.5427,
     "Q_t": 0.3568,
-    "LCRI_t": 0.3762,
+    "LCRI_t": 0.4314,
     "p_stable": 0.0,
-    "p_stress": 0.7551
+    "p_stress": 0.806
   },
   "trade_recommendation": {
     "core_action": "LONG SPY \u2014 REDUCED 50%",
-    "core_instrument": "SPY @ ~$728.74",
+    "core_instrument": "SPY @ ~$720.32",
     "hedge_type": "LONG STRADDLE + ELEVATED VOL",
-    "put_instrument": "SPY Put $678",
+    "put_instrument": "SPY Put $670",
     "put_strike_pct": -7.0,
     "put_expiry": "2027-02-19",
-    "call_instrument": "SPY ATM Call $729",
+    "call_instrument": "SPY ATM Call $720",
     "payoff_up": 4.5,
     "payoff_down": 4.5,
     "max_loss": 1.8,
-    "rec_hash": "eec411c06250"
+    "rec_hash": "50e42b783730"
   },
   "derivatives": {
-    "vix_spot": 16.75,
-    "vix_3m": 19.200000762939453,
-    "skew": 149.9499969482422,
-    "vvix": 85.16999816894531,
+    "vix_spot": 18.709999084472656,
+    "vix_3m": 20.15999984741211,
+    "skew": 149.13999938964844,
+    "vvix": 89.77999877929688,
     "term_structure": "CONTANGO",
     "stress_level": "ELEVATED",
     "aggregate_score": 0.405
   },
   "audit": {
     "immutable": true,
-    "chain_hash": "c2af310e31bc",
+    "chain_hash": "3023be0c1e2a",
     "note": "Signal generated before market open. Cannot be retroactively modified."
   }
 }
